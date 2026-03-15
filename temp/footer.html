@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .daily-network-footer * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .daily-network-footer {
+            background: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 50%, #fbbf24 100%);
+            border-top: none;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        .footer-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 48px 16px;
+        }
+
+        .footer-title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: white;
+        }
+
+        .footer-subtitle {
+            text-align: center;
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 32px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        @media (min-width: 640px) {
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .site-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: block;
+        }
+
+        .site-card:hover {
+            background: #f9fafb;
+            border-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .site-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .site-icon {
+            font-size: 28px;
+            line-height: 1;
+        }
+
+        .site-info {
+            flex: 1;
+        }
+
+        .site-name {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 2px;
+        }
+
+        .site-url {
+            font-size: 13px;
+            color: #6b7280;
+        }
+
+        .site-description {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #4b5563;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 24px;
+            text-align: center;
+        }
+
+        .footer-copyright {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 8px;
+        }
+
+        .footer-links {
+            display: none;
+        }
+
+        .footer-link {
+            display: none;
+        }
+    </style>
+<script async src="https://bolt.new/badge.js?s=79211a7d-9802-423a-aaf0-5aaf1cdb3c93"></script></head>
+<body>
+    <footer class="daily-network-footer">
+        <div class="footer-container">
+            <h2 class="footer-title">The AllofDay.com Network</h2>
+            <p class="footer-subtitle"> Fulfilling your Learning, Leisure and Life Pursuits. Updated Daily and Available 24/7</p>
+
+            <div class="footer-grid">
+                <a href="https://AllofDay.com" class="site-card">
+                    <div class="site-header">
+                        <div class="site-icon">🌐</div>
+                        <div class="site-info">
+                            <div class="site-name">AllofDay</div>
+                            <div class="site-url">AllofDay.com</div>
+                        </div>
+                    </div>
+                    <p class="site-description">
+                        Your central hub for all daily content. Access jokes, quotes, scores, facts, and games all in one place.
+                    </p>
+                </a>
+
+                <a href="https://jokeofday.net" class="site-card">
+                    <div class="site-header">
+                        <div class="site-icon">😂</div>
+                        <div class="site-info">
+                            <div class="site-name">Joke of Day</div>
+                            <div class="site-url">JokeofDay.com</div>
+                        </div>
+                    </div>
+                    <p class="site-description">
+                        Start your day with laughter. Fresh, funny jokes delivered daily to brighten your morning.
+                    </p>
+                </a>
+
+                <a href="https://factofday.com" class="site-card">
+                    <div class="site-header">
+                        <div class="site-icon">🧠</div>
+                        <div class="site-info">
+                            <div class="site-name">Fact of  Day</div>
+                            <div class="site-url">FactofDay.com</div>
+                        </div>
+                    </div>
+                    <p class="site-description">
+                        Expand your knowledge with fascinating facts, trivia, and mind-blowing discoveries every day.
+                    </p>
+                </a>
+
+                <a href="https://quoteofday.net" class="site-card">
+                    <div class="site-header">
+                        <div class="site-icon">💭</div>
+                        <div class="site-info">
+                            <div class="site-name">Quote of Day</div>
+                            <div class="site-url">QuoteofDay.com</div>
+                        </div>
+                    </div>
+                    <p class="site-description">
+                        Daily inspiration and wisdom from history's greatest thinkers, leaders, and visionaries.
+                    </p>
+                </a>
+
+                <a href="https://songofday.com" class="site-card">
+                    <div class="site-header">
+                        <div class="site-icon">🎵</div>
+                        <div class="site-info">
+                            <div class="site-name">Song of Day</div>
+                            <div class="site-url">SongofDay.com</div>
+                        </div>
+                    </div>
+                    <p class="site-description">
+                        Discover great music daily across multiple genres. Find your new favorite song every day.
+                    </p>
+                </a>
+
+                <a href="https://moneyofday.com" class="site-card">
+                    <div class="site-header">
+                        <div class="site-icon">💰</div>
+                        <div class="site-info">
+                            <div class="site-name">Money of Day</div>
+                            <div class="site-url">MoneyofDay.com</div>
+                        </div>
+                    </div>
+                    <p class="site-description">
+                        Daily financial tips, market insights, and money-saving strategies to help you build wealth.
+                    </p>
+                </a>
+
+                <a href="https://scoresofday.com" class="site-card">
+                    <div class="site-header">
+                        <div class="site-icon">🏆</div>
+                        <div class="site-info">
+                            <div class="site-name">Scores of  Day</div>
+                            <div class="site-url">ScoresofDay.com</div>
+                        </div>
+                    </div>
+                    <p class="site-description">
+                        Stay updated with the latest sports scores, highlights, and game summaries from around the world.
+                    </p>
+                </a>
+
+                <a href="https://gameofday.net" class="site-card">
+                    <div class="site-header">
+                        <div class="site-icon">🎮</div>
+                        <div class="site-info">
+                            <div class="site-name">Game of Day</div>
+                            <div class="site-url">GameofDay.com</div>
+                        </div>
+                    </div>
+                    <p class="site-description">
+                        Challenge yourself with daily brain games, puzzles, and fun challenges to keep your mind sharp.
+                    </p>
+                </a>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2026 AllofDay.com. All rights reserved.
+                </p>
+                <div class="footer-links">
+                    <a href="https://AllofDay.com" class="footer-link">Home</a>
+                    <a href="https://AllofDay.com/about" class="footer-link">About</a>
+                    <a href="https://AllofDay.com/privacy" class="footer-link">Privacy</a>
+                    <a href="https://AllofDay.com/terms" class="footer-link">Terms</a>
+                    <a href="https://AllofDay.com/contact" class="footer-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

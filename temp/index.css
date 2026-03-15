@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.external-header-wrapper,
+.external-footer-wrapper {
+  width: 100%;
+}
+
+.external-header-wrapper * {
+  box-sizing: border-box;
+}
+
+.external-footer-wrapper * {
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .external-header-wrapper .daily-network-link,
+  .external-header-wrapper a,
+  .external-header-wrapper button {
+    font-size: 0.65rem !important;
+    padding: 0.35rem 0.4rem !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    min-width: auto !important;
+  }
+
+  .external-header-wrapper [style*="flex"],
+  .external-header-wrapper [style*="display: flex"],
+  .external-header-wrapper > div > div {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    gap: 0.2rem !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .external-header-wrapper [style*="flex"]::-webkit-scrollbar,
+  .external-header-wrapper > div > div::-webkit-scrollbar {
+    height: 0px;
+    display: none;
+  }
+
+  div[class*="from-amber-100"] > div {
+    flex-wrap: nowrap !important;
+    overflow-x: hidden !important;
+    gap: 0.15rem !important;
+  }
+
+  div[class*="from-amber-100"] button {
+    flex-shrink: 0 !important;
+    min-width: auto !important;
+    font-size: 0.55rem !important;
+    padding: 0.3rem 0.3rem !important;
+  }
+
+  div[class*="from-amber-100"] div[class*="flex items-center rounded-lg"] {
+    flex-shrink: 0 !important;
+    width: 65px !important;
+    padding: 0.3rem 0.3rem !important;
+    font-size: 0.55rem !important;
+  }
+
+  div[class*="from-amber-100"] div[class*="flex items-center rounded-lg"] input {
+    font-size: 0.5rem !important;
+    width: 38px !important;
+    margin-left: 0.2rem !important;
+  }
+
+  div[class*="from-amber-100"] svg {
+    width: 10px !important;
+    height: 10px !important;
+  }
+
+  .external-footer-wrapper [style*="grid"],
+  .external-footer-wrapper [class*="grid"],
+  .external-footer-wrapper > div > div {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem !important;
+  }
+
+  .external-footer-wrapper a,
+  .external-footer-wrapper [class*="category"] {
+    font-size: 0.85rem !important;
+    padding: 0.5rem !important;
+  }
+}
